@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026 Tyroonis
 cmake_minimum_required(VERSION 3.20)
-project(LinuxXR VERSION 0.3.3 LANGUAGES C CXX)
+project(LinuxXR VERSION 0.3.4 LANGUAGES C CXX)
 
 # ---------------------------------------------------------------------------
 # LinuxXR - native Unity XR provider (OpenXR + Vulkan) for the Linux Editor

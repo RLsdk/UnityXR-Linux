@@ -2,6 +2,11 @@
 
 **English** | [Deutsch](README.de.md)
 
+> **This fork** (0.3.4) fixes head-rotation judder in the headset: poses are predicted for the frame's own display time
+> and the layer pose sent to the runtime is exactly the pose Unity rendered with (see [CHANGELOG](CHANGELOG.md)).
+> Install: *Package Manager -> + -> Add package from git URL...* -> `https://github.com/RLsdk/UnityXR-Linux.git#upm`
+> (replaces the upstream package; restart the Editor once when the setup wizard asks).
+
 **Press Play in the Unity 6 Linux Editor and the scene runs on your Meta Quest.** LinuxXR is a native Unity XR provider
 (`libLinuxXR.so` + the UPM package `com.tyroonis.xr.linuxopenxr`) that streams the Editor's Play Mode to a Quest through
 [WiVRn](https://github.com/WiVRn/WiVRn) over Wi-Fi or USB. No SteamVR, no Meta Quest Link. Because the game runs inside the
