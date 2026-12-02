@@ -27,7 +27,7 @@ namespace Tyroonis.XR.LinuxXR.Editor
         const string OldFolder = "Assets/XR/LinuxXR";   // location used by older installs (not scanned by Unity)
         public const string ManifestPath = Folder + "/UnitySubsystemsManifest.json";
         public const string PluginFolder = Folder + "/Plugins/Linux/x86_64";
-        const string Version = "0.3.3";
+        const string Version = "0.3.4";
         const string RestartKey = "LinuxXR.NativeChangedThisSession";
 
         static readonly string[] NativeFiles = { "libLinuxXR.so", "libopenxr_loader.so.1", "LICENSE-openxr-loader.txt" };
